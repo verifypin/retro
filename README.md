@@ -1,13 +1,13 @@
-# Retro 90s Website
+# retro
 
-Welcome to the Retro 90s Website project! This project is a nostalgic homage to the chaotic and colorful web design of the 1990s. It features a variety of elements that capture the essence of that era, including blinking text, animated GIFs, and a vibrant color scheme.
+Welcome to the Retro themed website! This website is a nostalgic homage to the chaotic and colorful web design of the 1990s. It features a variety of elements that capture the essence of that era, including blinking text, animated GIFs, and a vibrant color scheme.
 
 ## Project Structure
 
 The project is organized as follows:
 
 ```
-retro-90s-website
+retro
 ├── index.html        # Main HTML file containing the website structure
 ├── css
 │   ├── style.css     # Main styles for the website
